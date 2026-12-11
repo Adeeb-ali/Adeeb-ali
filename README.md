@@ -146,49 +146,12 @@ Research on **AI acceleration, FPGA computing and hardware–software co-design*
 
 ## 🛠️ Technical Skills
 
-**🔌 FPGA & Hardware Acceleration**<br/>
-![Vitis HLS](https://img.shields.io/badge/Vitis_HLS-ED1C24?style=flat&logo=amd&logoColor=white)
-![Vivado](https://img.shields.io/badge/Vivado-ED1C24?style=flat&logo=amd&logoColor=white)
-![Vitis AI](https://img.shields.io/badge/Vitis_AI-ED1C24?style=flat&logo=amd&logoColor=white)
-![Verilog](https://img.shields.io/badge/Verilog-555555?style=flat)
-![VHDL](https://img.shields.io/badge/VHDL-555555?style=flat)
-![PYNQ](https://img.shields.io/badge/PYNQ--Z2-F58220?style=flat)
-![ZCU104](https://img.shields.io/badge/ZCU104-F58220?style=flat)
-![AXI](https://img.shields.io/badge/AXI4_/_AXI--Lite-555555?style=flat)
-
-`HLS dataflow & pipelining` `DSP48 packing` `AXI interfaces` `Zynq PS–PL co-design` `fixed-point arithmetic` `timing closure` `bit-exact verification`
-
-**🧠 AI / Machine Learning**<br/>
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat&logo=onnx&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-
-`PTQ / QAT` `INT8 / INT4 / INT2 / mixed precision` `LSQ` `knowledge distillation` `NAS` `CNNs` `LLM inference` `Visual SLAM (ORB-SLAM3)` `object detection` `image enhancement`
-
-**💻 Languages**<br/>
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Verilog](https://img.shields.io/badge/Verilog-555555?style=flat)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
-**🧰 Tools & Development**<br/>
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
+| | |
+|---|---|
+| 💻 **Languages** | ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Verilog](https://img.shields.io/badge/Verilog-555555?style=for-the-badge) |
+| 🔌 **FPGA** | ![Vitis HLS](https://img.shields.io/badge/Vitis_HLS-ED1C24?style=for-the-badge&logo=amd&logoColor=white) |
+| 🧠 **AI** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) |
+| 🧰 **Tools** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
 
 ---
 
