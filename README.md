@@ -46,6 +46,12 @@ Research on **AI acceleration, FPGA computing and hardware–software co-design*
 
 ## 🚀 Featured Projects
 
+<p align="center">
+  <a href="https://github.com/Adeeb-ali/LLm_on_fpga"><img src="assets/card-tinychat.svg" width="32%" alt="TinyChat-Z2: LLM on FPGA, 12.5 tokens per second"/></a>
+  <a href="https://github.com/Adeeb-ali/-BitWidth_CNN_Accelerator"><img src="assets/card-bitwidth.svg" width="32%" alt="BitWidth CNN: 2/4/8-bit ResNet-18, 93.89 percent, 62.8 FPS"/></a>
+  <a href="https://github.com/Adeeb-ali/fulcrum-rtl"><img src="assets/card-fulcrum.svg" width="32%" alt="Fulcrum: 5 engines on 1 chip, bit-exact"/></a>
+</p>
+
 > Every number below was **measured on real hardware** and is backed by logs and reports in each repo.
 
 ### 🤖 [TinyChat-Z2](https://github.com/Adeeb-ali/LLm_on_fpga): a language model (LLM) chatbot on a $100-class FPGA
