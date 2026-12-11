@@ -1,24 +1,25 @@
 <div align="center">
 
-# Hi, I'm Adeeb Ali 👋
+<img src="assets/starry-banner.svg" width="100%" alt="Adeeb Ali, FPGA and AI Hardware Engineer, Starry Night style banner"/>
 
-### FPGA & AI Hardware Engineer · Edge AI · Neural Network Quantization · Hardware–Software Co-Design
+### 🌻 Hi, I'm Adeeb Ali 👋
 
 **I take neural networks that normally need a big GPU and make them run on small, low-power FPGA chips,<br/>
 with the same answer as the software, bit for bit.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/adeebali521)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white)](mailto:aliadee2003@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?logo=github&logoColor=white)](https://github.com/Adeeb-ali)
-![Profile views](https://komarev.com/ghpvc/?username=Adeeb-ali&color=blue&style=flat)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1E4D8C?style=for-the-badge&logo=linkedin&logoColor=F4E9C1)](https://linkedin.com/in/adeebali521)
+[![Email](https://img.shields.io/badge/Email-Contact-D99A1E?style=for-the-badge&logo=gmail&logoColor=0B1F4B)](mailto:aliadee2003@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-0B1F4B?style=for-the-badge&logo=github&logoColor=F2C230)](https://github.com/Adeeb-ali)
+![Profile views](https://komarev.com/ghpvc/?username=Adeeb-ali&color=1E4D8C&style=for-the-badge&label=VISITORS)
 
 </div>
 
----
+<p align="center"><img src="assets/brush-divider.svg" width="100%" alt=""/></p>
 
 ## 🧭 What I do, in one picture
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#1E4D8C","primaryTextColor":"#F4E9C1","primaryBorderColor":"#F2C230","lineColor":"#D99A1E","fontFamily":"Georgia, serif"}}}%%
 flowchart LR
     A["🧠 Trained model<br/>FP32, PyTorch"] --> B["🔢 Quantize<br/>FP32 → INT8 / 4 / 2<br/>PTQ + QAT"]
     B --> C["🧮 Golden model<br/>integer-only<br/>Python + C"]
@@ -34,14 +35,14 @@ flowchart LR
 4. **System.** In Vivado I connect the accelerator to the ARM processor inside the Zynq chip.
 5. **Proof.** On the real board, every output is compared with the golden model. My designs match it **bit for bit**, so the FPGA accuracy *is* the model accuracy.
 
----
+<p align="center"><img src="assets/brush-divider.svg" width="100%" alt=""/></p>
 
 ## 🔬 Current Work
 
 ### Research Intern, Yuan Ze University 🇹🇼 · `2026 – Present`
 Research on **AI acceleration, FPGA computing and hardware–software co-design**: efficient architectures for neural network inference, memory efficiency and parallel processing on FPGAs.
 
----
+<p align="center"><img src="assets/brush-divider.svg" width="100%" alt=""/></p>
 
 ## 🚀 Featured Projects
 
@@ -61,7 +62,7 @@ Research on **AI acceleration, FPGA computing and hardware–software co-design*
 
 `PyTorch` `INT8 quantization` `Vitis HLS` `Vivado` `PYNQ-Z2` `KV cache` `GEMV engine` `LLM inference`
 
----
+<p align="center"><img src="assets/brush-divider.svg" width="100%" alt=""/></p>
 
 ### ⚡ [BitWidth CNN Accelerator](https://github.com/Adeeb-ali/-BitWidth_CNN_Accelerator): mixed 2/4/8-bit ResNet-18 on FPGA
 
@@ -78,7 +79,7 @@ Research on **AI acceleration, FPGA computing and hardware–software co-design*
 
 `PyTorch` `PTQ` `QAT` `mixed precision` `Vitis HLS` `Vivado` `AXI` `PYNQ-Z2` `Docker`
 
----
+<p align="center"><img src="assets/brush-divider.svg" width="100%" alt=""/></p>
 
 ### 🛠️ [Fulcrum](https://github.com/Adeeb-ali/fulcrum-rtl): multi-engine accelerator · [AI Cleaner + Night Vision apps](https://github.com/Adeeb-ali/FULCRUM)
 
@@ -99,7 +100,7 @@ Research on **AI acceleration, FPGA computing and hardware–software co-design*
 
 `Vitis HLS` `Vivado` `INT8 CNN` `FFT` `post-quantum crypto` `SHA-3` `YOLOX` `Zero-DCE++` `PYNQ`
 
----
+<p align="center"><img src="assets/brush-divider.svg" width="100%" alt=""/></p>
 
 ### 🌅 [FPGA-Accelerated Image Enhancement](https://github.com/Adeeb-ali/FPGA-Accelerated-Image-Enhancement-using-Quantization-Aware-Residual-CNN): QAT Residual CNN on ZCU104
 
@@ -111,7 +112,7 @@ Research on **AI acceleration, FPGA computing and hardware–software co-design*
 
 `PyTorch` `Vitis AI` `DPU` `ZCU104` `NAS` `QAT` `INT8` `C++` `Docker`
 
----
+<p align="center"><img src="assets/brush-divider.svg" width="100%" alt=""/></p>
 
 ### 🌑 [EnhancementNet](https://github.com/Adeeb-ali/Low-Light-Image-Enhancement-for-SLAM_and-FPGA): low-light enhancement for Visual SLAM · [SLAM evaluation](https://github.com/Adeeb-ali/low-light-enhancement-for-visual-slam)
 
@@ -123,7 +124,7 @@ Research on **AI acceleration, FPGA computing and hardware–software co-design*
 
 `PyTorch` `OpenCV` `ORB-SLAM3` `NAS` `Computer Vision` `Docker`
 
----
+<p align="center"><img src="assets/brush-divider.svg" width="100%" alt=""/></p>
 
 ### 🧩 More hardware & low-level work
 
@@ -133,7 +134,7 @@ Research on **AI acceleration, FPGA computing and hardware–software co-design*
 | 🔲 [Canny Edge Detector in C++](https://github.com/Adeeb-ali/edge-detector-cpp) | Full Canny pipeline from scratch with **no OpenCV**: Gaussian blur, Scharr gradient, non-max suppression, BFS/DFS hysteresis, profiling, Docker |
 | 🖥️ [Nand to Tetris](https://github.com/Adeeb-ali/nand2_tetris) | A whole computer built from NAND gates up: logic, ALU, CPU, memory |
 
----
+<p align="center"><img src="assets/brush-divider.svg" width="100%" alt=""/></p>
 
 ## 💼 Experience
 
@@ -142,18 +143,18 @@ Research on **AI acceleration, FPGA computing and hardware–software co-design*
 | **Research Intern**: AI acceleration, FPGA computing, HW/SW co-design | Yuan Ze University, Taiwan 🇹🇼 | 2026 – Present |
 | **RF Engineer Intern**: antenna radiation patterns, multi-configuration RF measurements, signal analysis for satellite communication | Orbital Link India, Aligarh 🇮🇳 | 2024 – Present |
 
----
+<p align="center"><img src="assets/brush-divider.svg" width="100%" alt=""/></p>
 
 ## 🛠️ Technical Skills
 
 | | |
 |---|---|
-| 💻 **Languages** | ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Verilog](https://img.shields.io/badge/Verilog-555555?style=for-the-badge) |
-| 🔌 **FPGA** | ![Vitis HLS](https://img.shields.io/badge/Vitis_HLS-ED1C24?style=for-the-badge&logo=amd&logoColor=white) |
-| 🧠 **AI** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) |
-| 🧰 **Tools** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
+| 💻 **Languages** | ![C++](https://img.shields.io/badge/C++-1E4D8C?style=for-the-badge&logo=cplusplus&logoColor=F4E9C1) ![Python](https://img.shields.io/badge/Python-1E4D8C?style=for-the-badge&logo=python&logoColor=F2C230) ![Verilog](https://img.shields.io/badge/Verilog-1E4D8C?style=for-the-badge&logoColor=F4E9C1) |
+| 🔌 **FPGA** | ![Vitis HLS](https://img.shields.io/badge/Vitis_HLS-D99A1E?style=for-the-badge&logo=amd&logoColor=0B1F4B) |
+| 🧠 **AI** | ![PyTorch](https://img.shields.io/badge/PyTorch-F2C230?style=for-the-badge&logo=pytorch&logoColor=0B1F4B) |
+| 🧰 **Tools** | ![Linux](https://img.shields.io/badge/Linux-14261C?style=for-the-badge&logo=linux&logoColor=F2C230) ![Docker](https://img.shields.io/badge/Docker-14261C?style=for-the-badge&logo=docker&logoColor=8FB3D9) ![Git](https://img.shields.io/badge/Git-14261C?style=for-the-badge&logo=git&logoColor=D99A1E) |
 
----
+<p align="center"><img src="assets/brush-divider.svg" width="100%" alt=""/></p>
 
 ## 🎯 Research Interests
 
@@ -163,21 +164,27 @@ Research on **AI acceleration, FPGA computing and hardware–software co-design*
 - **Hardware–software co-design**: bit-exact golden models, verification and deployment
 - **Computer vision for robotics**: low-light perception and visual SLAM
 
----
+<p align="center"><img src="assets/brush-divider.svg" width="100%" alt=""/></p>
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Adeeb-ali&theme=dark&hide_border=true&include_all_commits=false&count_private=false" height="165" />
-  <img src="https://streak-stats.demolab.com/?user=Adeeb-ali&theme=dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.shion.dev/api?username=Adeeb-ali&show_icons=true&include_all_commits=false&count_private=false&bg_color=0B1F4B&title_color=F2C230&text_color=F4E9C1&icon_color=D99A1E&border_color=D99A1E&hide_border=false" height="165" />
+  <img src="https://streak-stats.demolab.com/?user=Adeeb-ali&background=0B1F4B&border=D99A1E&stroke=1E4D8C&ring=F2C230&fire=F2C230&currStreakNum=F4E9C1&sideNums=F4E9C1&currStreakLabel=F2C230&sideLabels=F2C230&dates=8FB3D9" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Adeeb-ali&theme=dark&hide_border=true&layout=compact" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Adeeb-ali&layout=compact&bg_color=0B1F4B&title_color=F2C230&text_color=F4E9C1&icon_color=D99A1E&border_color=D99A1E&hide_border=false" />
+</p>
+
+<p align="center">
+  <img src="assets/wheatfield-footer.svg" width="100%" alt="Wheat field footer with a Van Gogh quote"/>
 </p>
 
 <div align="center">
 
-**"If it isn't bit-exact on the board, it isn't done."** ⚡
+**"If it isn't bit-exact on the board, it isn't done."** ⚡🌻
+
+<sub>Banner and art: original drawings in the style of Vincent van Gogh, made as SVG for this profile.</sub>
 
 </div>
